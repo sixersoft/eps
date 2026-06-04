@@ -1,0 +1,51 @@
+{
+    "name": "sixersoft/eps",
+    "description": "EPS Payment Gateway for Laravel - Easy Payment System (eps.com.bd). Simple integration with token, payment initialization, verification, and optional currency conversion to BDT.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SixerSoft",
+            "email": "support@sixersoft.com"
+        }
+    ],
+    "homepage": "https://github.com/sixersoft/eps",
+    "keywords": [
+        "laravel",
+        "eps",
+        "payment",
+        "gateway",
+        "bangladesh",
+        "eps.com.bd",
+        "easy payment system",
+        "bd payment"
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sixersoft\\Eps\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sixersoft\\Eps\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sixersoft\\Eps\\EpsServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
